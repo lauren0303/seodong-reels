@@ -1,23 +1,5 @@
 [
  {
-  "id": "18085375031705227",
-  "permalink": "https://www.instagram.com/reel/DgzGI5oSJ_b/",
-  "date": "2026-12-11",
-  "kind": "reel",
-  "title": "강아지 키우는 사람이 여행하는 방법",
-  "caption": "강아지 키우는 사람이 여행하는 방법",
-  "thumb": "images/18085375031705227.jpg",
-  "tags": {
-   "region": [],
-   "type": [],
-   "goods": [],
-   "category": "일상",
-   "keywords": [
-    "일상"
-   ]
-  }
- },
- {
   "id": "18158215819527782",
   "permalink": "https://www.instagram.com/reel/DgyWsS2yMFI/",
   "date": "2026-12-10",
@@ -47,14 +29,16 @@
    "region": [],
    "type": [],
    "goods": [
-    "간식",
-    "양치"
+    "AI영상",
+    "게임"
    ],
-   "category": "용품",
+   "category": "정보",
    "keywords": [
-    "간식",
-    "양치",
-    "용품"
+    "AI영상",
+    "게임",
+    "힉스필드",
+    "블렌더",
+    "정보"
    ],
    "ad": "광고"
   }
